@@ -321,6 +321,7 @@ def page(title, description, body, depth, path, demo=False):
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="google-site-verification" content="5nwiXmxoefCi6I3vLwyFKSCmsUCmTE26It58eW7jBIw" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(description)}">
