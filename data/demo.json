@@ -1,0 +1,245 @@
+{
+  "demo": true,
+  "season": "Demo",
+  "tipoff": {
+    "date": "2026-03-27",
+    "text": "Friday 27 March 2026 (sample)",
+    "where": "Sample Arena, Pretoria, South Africa"
+  },
+  "phases": [
+    {
+      "name": "Sample group phase",
+      "dates": "27 to 28 March 2026",
+      "where": "Sample Arena, Pretoria, South Africa"
+    },
+    {
+      "name": "Sample finals",
+      "dates": "30 to 31 May 2026",
+      "where": "Sample Arena, Kigali, Rwanda"
+    }
+  ],
+  "conferences": [
+    {
+      "name": "Kalahari Conference",
+      "advance": 2
+    },
+    {
+      "name": "Nile Conference",
+      "advance": 2
+    }
+  ],
+  "teams": [
+    {
+      "name": "Demo Lagos",
+      "country": "Nigeria",
+      "conference": "Kalahari Conference",
+      "short": "LAG"
+    },
+    {
+      "name": "Demo Pretoria",
+      "country": "South Africa",
+      "conference": "Kalahari Conference",
+      "short": "PTA"
+    },
+    {
+      "name": "Demo Kigali",
+      "country": "Rwanda",
+      "conference": "Kalahari Conference",
+      "short": "KGL"
+    },
+    {
+      "name": "Demo Cairo",
+      "country": "Egypt",
+      "conference": "Nile Conference",
+      "short": "CAI"
+    },
+    {
+      "name": "Demo Dakar",
+      "country": "Senegal",
+      "conference": "Nile Conference",
+      "short": "DKR"
+    },
+    {
+      "name": "Demo Rabat",
+      "country": "Morocco",
+      "conference": "Nile Conference",
+      "short": "RBT"
+    }
+  ],
+  "games": [
+    {
+      "id": "d-01",
+      "date": "2026-03-27",
+      "local_time": "16:00",
+      "timezone": "Africa/Johannesburg",
+      "team_a": "Demo Lagos",
+      "team_b": "Demo Pretoria",
+      "venue": "Sample Arena",
+      "city": "Pretoria",
+      "stage": "Group phase",
+      "score_a": 78,
+      "score_b": 71,
+      "stat_lines": [
+        {
+          "player": "A. Sample",
+          "team": "Demo Lagos",
+          "pts": 26,
+          "reb": 9,
+          "ast": 4,
+          "stl": 2
+        },
+        {
+          "player": "B. Example",
+          "team": "Demo Pretoria",
+          "pts": 22,
+          "reb": 12,
+          "ast": 3,
+          "blk": 2
+        }
+      ]
+    },
+    {
+      "id": "d-02",
+      "date": "2026-03-27",
+      "local_time": "19:00",
+      "timezone": "Africa/Johannesburg",
+      "team_a": "Demo Cairo",
+      "team_b": "Demo Dakar",
+      "venue": "Sample Arena",
+      "city": "Pretoria",
+      "stage": "Group phase",
+      "score_a": 82,
+      "score_b": 75
+    },
+    {
+      "id": "d-03",
+      "date": "2026-03-28",
+      "local_time": "16:00",
+      "timezone": "Africa/Johannesburg",
+      "team_a": "Demo Kigali",
+      "team_b": "Demo Pretoria",
+      "venue": "Sample Arena",
+      "city": "Pretoria",
+      "stage": "Group phase",
+      "score_a": 69,
+      "score_b": 80,
+      "stat_lines": [
+        {
+          "player": "C. Placeholder",
+          "team": "Demo Pretoria",
+          "pts": 31,
+          "reb": 7,
+          "ast": 5,
+          "stl": 3
+        }
+      ]
+    },
+    {
+      "id": "d-07",
+      "date": "2026-03-28",
+      "local_time": "19:00",
+      "timezone": "Africa/Johannesburg",
+      "team_a": "Demo Lagos",
+      "team_b": "Demo Kigali",
+      "venue": "Sample Arena",
+      "city": "Pretoria",
+      "stage": "Group phase",
+      "score_a": 85,
+      "score_b": 77,
+      "stat_lines": [
+        {
+          "player": "A. Sample",
+          "team": "Demo Lagos",
+          "pts": 34,
+          "reb": 11,
+          "ast": 6,
+          "stl": 1,
+          "blk": 3
+        },
+        {
+          "player": "D. Testname",
+          "team": "Demo Kigali",
+          "pts": 24,
+          "reb": 5,
+          "ast": 8
+        }
+      ]
+    },
+    {
+      "id": "d-04",
+      "date": "2026-04-24",
+      "local_time": "20:00",
+      "timezone": "Africa/Casablanca",
+      "team_a": "Demo Cairo",
+      "team_b": "Demo Rabat",
+      "venue": "Sample Complex",
+      "city": "Rabat",
+      "stage": "Group phase",
+      "score_a": 88,
+      "score_b": 80
+    },
+    {
+      "id": "d-08",
+      "date": "2026-04-25",
+      "local_time": "18:00",
+      "timezone": "Africa/Casablanca",
+      "team_a": "Demo Dakar",
+      "team_b": "Demo Rabat",
+      "venue": "Sample Complex",
+      "city": "Rabat",
+      "stage": "Group phase",
+      "score_a": 90,
+      "score_b": 84
+    },
+    {
+      "id": "d-05",
+      "date": "2026-05-30",
+      "local_time": "18:00",
+      "timezone": "Africa/Kigali",
+      "team_a": "Demo Lagos",
+      "team_b": "Demo Dakar",
+      "venue": "Sample Arena",
+      "city": "Kigali",
+      "stage": "Semi-final",
+      "type": "knockout",
+      "score_a": 81,
+      "score_b": 76,
+      "stat_lines": [
+        {
+          "player": "A. Sample",
+          "team": "Demo Lagos",
+          "pts": 29,
+          "reb": 10,
+          "ast": 7,
+          "stl": 2
+        }
+      ]
+    },
+    {
+      "id": "d-06",
+      "date": "2026-05-31",
+      "local_time": "00:30",
+      "timezone": "Africa/Kigali",
+      "team_a": "Demo Cairo",
+      "team_b": "Demo Pretoria",
+      "venue": "Sample Arena",
+      "city": "Kigali",
+      "stage": "Semi-final",
+      "type": "knockout",
+      "score_a": 87,
+      "score_b": 90
+    },
+    {
+      "id": "d-09",
+      "date": "2026-05-31",
+      "local_time": "20:00",
+      "timezone": "Africa/Kigali",
+      "team_a": "Demo Lagos",
+      "team_b": "Demo Pretoria",
+      "venue": "Sample Arena",
+      "city": "Kigali",
+      "stage": "Final",
+      "type": "knockout"
+    }
+  ]
+}

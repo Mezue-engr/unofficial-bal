@@ -1,0 +1,36 @@
+{
+  "demo": false,
+  "season": "2027",
+  "tipoff": {
+    "date": "2027-03-19",
+    "text": "Friday 19 March 2027",
+    "where": "SunBet Arena, Pretoria, South Africa"
+  },
+  "phases": [
+    {
+      "name": "Kalahari Conference group phase",
+      "dates": "19 to 28 March 2027",
+      "where": "SunBet Arena, Pretoria, South Africa"
+    },
+    {
+      "name": "Nile Conference group phase",
+      "dates": "23 April to 2 May 2027",
+      "where": "BK Arena, Kigali, Rwanda"
+    },
+    {
+      "name": "Playoffs and Final",
+      "dates": "Final on 30 May 2027",
+      "where": "host city to be announced"
+    }
+  ],
+  "conferences": [
+    {
+      "name": "Kalahari Conference"
+    },
+    {
+      "name": "Nile Conference"
+    }
+  ],
+  "teams": [],
+  "games": []
+}
